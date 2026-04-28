@@ -1,4 +1,4 @@
-# Custom Image Classifier (PyTorch)
+# CNN Custom Image Classifier (PyTorch, FastAPI)
 
 This project implements an end-to-end deep learning pipeline using PyTorch to classify custom images into different categories using a Convolutional Neural Network (CNN), along with a FastAPI-based deployment for real-time inference.
 
